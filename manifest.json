@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 5,
+  "id": "com.sky14studio.panel",
+  "name": "Sky.14Studio",
+  "version": "1.0.0",
+  "main": "index.html",
+  "host": [
+    {
+      "app": "PPRO",
+      "minVersion": "22.0"
+    }
+  ],
+  "description": "Sky.14Studio — asset library, motion and workflow toolkit for Adobe Premiere Pro",
+  "requiredPermissions": {
+    "localFileSystem": "request",
+    "network": {
+      "domains": [
+        "https://api.openverse.org",
+        "https://archive.org",
+        "https://commons.wikimedia.org",
+        "https://upload.wikimedia.org",
+        "https://api.github.com",
+        "https://raw.githubusercontent.com",
+        "https://codeload.github.com"
+      ]
+    },
+    "clipboard": "readAndWrite",
+    "allowCodeGenerationFromStrings": false,
+    "ipc": { "enablePluginCommunication": false }
+  }
+}

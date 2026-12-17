@@ -1,0 +1,34 @@
+{
+  "name": "sky14studio-ui",
+  "version": "1.0.0",
+  "description": "Sky.14Studio: a Mac-first Premiere Pro editing toolkit with assets, animated text, motion, guides, transitions and editing shortcuts",
+  "private": true,
+  "main": "src/ui/index.html",
+  "scripts": {
+    "dev": "vite",
+    "build:ui": "vite build",
+    "build": "node tools/build-sky-mac.js",
+    "build:mac": "node tools/build-sky-mac.js",
+    "install:mac": "node tools/build-sky-mac.js --install",
+    "package:mac": "node tools/build-sky-mac.js --package",
+    "pack": "node tools/generate-pack.js",
+    "fonts": "node tools/fetch-fonts.js",
+    "branding": "node tools/generate-sky-branding.js",
+    "test": "node tools/check-boundaries.js && node tools/test-core.js",
+    "mogrts": "node tools/build-mogrts.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.292.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "vite": "^5.0.0"
+  }
+}
